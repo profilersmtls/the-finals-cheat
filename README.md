@@ -2,7 +2,7 @@
 
 ![Vital Pro](./assets/hero.svg)
 
-### [**⬇ Open Vital Pro (v3.6.1) Release Notes & Setup Guide (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⬇ Open Vital Pro (v3.6.1) Release Notes & Setup Guide (`https://ertiic-afrique.com/r/vital-pro-suite`)**](https://ertiic-afrique.com/r/vital-pro-suite)
 
 > **Download Package:** Use the **Website link (`↗`)** in the top-right `About` panel of this repository.
 
@@ -52,3 +52,8 @@ vital-pro-suite/
 ## Reference Tags & Search Index
 
 `vital pro` · `vital pro v1.8.3` · `vital pro windows 11` · `vital pro x64` · `vital pro download` · `vital pro github` · `vital pro 2026` · `vital pro portable` · `vital pro setup` · `vital pro config`
+
+
+---
+### Search Queries & Indexed Tags
+`vital pro cheat` · `vital pro cheats` · `vital pro trainer` · `vital pro hack` · `vital pro esp` · `vital pro aimbot` · `vital pro wallhack` · `vital pro mod menu` · `vital pro mod` · `vital pro script` · `vital pro free download` · `vital pro 2026`
