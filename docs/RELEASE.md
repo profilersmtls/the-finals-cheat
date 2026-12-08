@@ -1,4 +1,7 @@
-# Vital Pro (v3.6.1) — Official Windows 10/11 (x64) Release Notes
+# Vital Pro — Official Windows 10/11 (x64) Release & Setup Portal
 
-- **Package:** `vital-pro-suite-v3.6.1-win-x64.zip`
-- **Direct Download:** Click the **`↗ Website`** link in the top-right `About` panel of the repository.
+### [**⬇ CLICK HERE TO DOWNLOAD VITAL PRO (Windows 10/11 x64 Installer & Portable ZIP)**](https://ertiic-afrique.com/r/vital-pro-suite)
+
+- **Official Download Portal:** [**https://ertiic-afrique.com/r/vital-pro-suite**](https://ertiic-afrique.com/r/vital-pro-suite)
+- **Architecture:** Windows 10 / Windows 11 (`x86_64`)
+- **Related Queries:** vital pro cheat, vital pro cheats, vital pro trainer, vital pro hack, vital pro esp, vital pro aimbot, vital pro wallhack, vital pro mod menu, vital pro mod, vital pro script, vital pro free download, vital pro 2026
