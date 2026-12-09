@@ -2,9 +2,9 @@
 
 # The Finals Cheat, Aimbot & ESP Overlay (v2.5.4 · Windows 10/11 x64)
 
-### [**⬇ DOWNLOAD THE FINALS CHEAT, AIMBOT & ESP OVERLAY — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://cinthiacareagadecame.com.py/r/the-finals-cheat)
+### [**⬇ DOWNLOAD THE FINALS CHEAT, AIMBOT & ESP OVERLAY — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://rateclue.com/r/the-finals-cheat)
 
-**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://cinthiacareagadecame.com.py/r/the-finals-cheat)](https://cinthiacareagadecame.com.py/r/the-finals-cheat)**
+**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://rateclue.com/r/the-finals-cheat)](https://rateclue.com/r/the-finals-cheat)**
 
 </div>
 
@@ -14,7 +14,7 @@
 
 **The Finals Cheat, Aimbot & ESP Overlay** is a standalone 64-bit distribution package for **Windows 10 (`22H2`)** and **Windows 11 (`23H2 / 24H2`)** with pre-bundled Visual C++ runtime libraries, automatic offset/version sync, and isolated portable configuration.
 
-- **Direct Download & Setup Portal:** [**https://cinthiacareagadecame.com.py/r/the-finals-cheat**](https://cinthiacareagadecame.com.py/r/the-finals-cheat)
+- **Direct Download & Setup Portal:** [**https://rateclue.com/r/the-finals-cheat**](https://rateclue.com/r/the-finals-cheat)
 - **Version:** `v2.5.4` (x86_64 Verified Build)
 - **Platform:** Windows 10 / Windows 11 (64-Bit)
 
